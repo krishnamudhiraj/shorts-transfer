@@ -12,3 +12,4 @@
 2026-12-04 | [SPACE] astronauts grow taller in space (spine stretch) | Inside Out | Can You Really Grow Taller In Space? #shorts | https://www.youtube.com/watch?v=JtZ5jUD8pZM
 2026-12-04 | [SURVIVAL] fall through thin ice | Stick Story | What To Do If You Fall Through Ice? #shorts | https://www.youtube.com/watch?v=TEEvqgJJfyA
 2026-12-05 | [HISTORY] 1914 Christmas Truce | Paper Atlas | The Night A World War Stopped To Sing #shorts | https://www.youtube.com/watch?v=msJJyPwyVzo
+2026-12-05 | [NATURE] wood frog freezes solid and revives | Inside Out | This Frog Freezes Solid And Comes Back To Life #shorts | https://www.youtube.com/watch?v=zE4XibxuMag
