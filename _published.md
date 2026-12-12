@@ -26,3 +26,4 @@
 2026-12-11 | [SURVIVAL] caught in an avalanche | Stick Story | What To Do If An Avalanche Hits You? #shorts | https://www.youtube.com/watch?v=ksGlhQQH94o
 2026-12-11 | [BODY] why fingers wrinkle in water (nerves, vasoconstriction, grip) | Inside Out | Why Do Your Fingers Turn Into Prunes? #shorts | https://www.youtube.com/watch?v=xIRST9UPKjU
 2026-12-12 | [HISTORY] Great Molasses Flood 1919 (Boston) | Paper Atlas | The Day A Flood Of Syrup Hit Boston #shorts | https://www.youtube.com/watch?v=wChcQg_I48Y
+2026-12-12 | [STORY] Great Canadian Maple Syrup Heist (Quebec reserve) | Tall Tale 3D | The Great Maple Syrup Heist #shorts | https://www.youtube.com/watch?v=0ZBbux5KvFY
