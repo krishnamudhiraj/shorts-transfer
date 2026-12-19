@@ -40,3 +40,4 @@
 2026-12-18 | [STORY] Wrong Way Corrigan flies to Ireland instead of California (1938) | Tall Tale 3D | He Flew The Wrong Way Across The Atlantic #shorts | https://www.youtube.com/watch?v=svmJbUOdfsY
 2026-12-18 | [SURVIVAL] car sinks in water (seatbelt, window, out) | Stick Story | What To Do If Your Car Sinks In Water? #shorts | https://www.youtube.com/watch?v=_NoD970_x0s
 2026-12-19 | [BODY] why your stomach growls (gut muscle contractions, empty gut louder, ghrelin) | Inside Out | Why Does Your Stomach Growl? #shorts | https://www.youtube.com/watch?v=6mNKbz7_RJU
+2026-12-19 | [HISTORY] 1814 Thames frost fair (old London Bridge dam, elephant on ice) | Paper Atlas | The Day London Held A Fair On The Thames #shorts | https://www.youtube.com/watch?v=sIZAX84-6uA
